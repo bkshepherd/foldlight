@@ -1,0 +1,2 @@
+Foldlight saves video with Mediabunny 1.66.8 (https://github.com/Vanilagy/mediabunny), unmodified,
+under the Mozilla Public License 2.0: https://www.mozilla.org/MPL/2.0/
